@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://i.imgur.com/axolotl-banner.png" alt="AxolotlBank Banner">
   <h1>AxolotlBank</h1>
   <p><strong>Complete Banking System for Minecraft</strong><br>
   Realistic, secure, and flexible banking for your server</p>
@@ -45,7 +44,6 @@ Whether you run a small survival server or a large network, AxolotlBank provides
 
 ### Permissions
 
-```yaml
 axolotlbank.account: true
 axolotlbank.open: true
 axolotlbank.deposit: true
@@ -54,3 +52,51 @@ axolotlbank.transfer: true
 axolotlbank.reload: true
 axolotlbank.bypasszone: true
 axolotlbank.admin: true
+
+### ⚙️ Configuration
+
+Example config.yml:
+# Database Settings
+database:
+  type: "sqlite"  # mysql, sqlite, h2
+  mysql:
+    host: "localhost"
+    port: 3306
+    database: "axolotlbank"
+    username: "root"
+    password: ""
+
+# Currency Settings
+currency:
+  material: "DIAMOND_ORE"
+  require_item: true   # false = virtual currency
+
+# Bank Zones (players can only use banks inside these regions)
+zones:
+  bank_zones:
+    main_bank:
+      world: "world"
+      x1: 100
+      y1: 64
+      z1: 200
+      x2: 120
+      y2: 70
+      z2: 220
+
+language: "en.yml"
+
+### 📥 Installation
+
+Download the latest AxolotlBank.jar from the Releases page.
+
+Place the JAR file into your server's plugins/ folder.
+
+Restart your server (do not use /reload – it can cause issues).
+
+Configure the plugin in plugins/AxolotlBank/config.yml.
+
+(Optional) Set up bank zones to restrict banking to specific areas.
+
+Done! Your players can now use /bank account to get started.
+
+<div align="center"> <b>AxolotlBank</b> – Making Minecraft Economies More Realistic & Fun<br> <sub>❤️ Created by YourName | Support on <a href="https://discord.gg/axolotl">Discord</a></sub> </div>
