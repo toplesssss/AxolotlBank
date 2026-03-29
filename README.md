@@ -99,4 +99,4 @@ Configure the plugin in plugins/AxolotlBank/config.yml.
 
 Done! Your players can now use /bank account to get started.
 
-<div align="center"> <b>AxolotlBank</b> – Making Minecraft Economies More Realistic & Fun<br> <sub>❤️ Created by YourName | Support on <a href="https://discord.gg/axolotl">Discord</a></sub> </div>
+<div align="center"> <b>AxolotlBank</b> – Making Minecraft Economies More Realistic & Fun<br> <sub>❤️ Created by toples | Support on <a href="https://github.com/toplesssss/AxolotlBank/issues">Issue</a></sub> </div>
