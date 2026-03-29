@@ -5,7 +5,6 @@
   
   [![SpigotMC](https://img.shields.io/badge/SpigotMC-1.16--1.20-orange)](https://www.spigotmc.org/)
   [![Java](https://img.shields.io/badge/Java-17-blue)](https://adoptium.net/)
-  [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
   [![Version](https://img.shields.io/badge/version-2.0.0-brightgreen)](https://github.com/yourname/AxolotlBank)
 </div>
 
